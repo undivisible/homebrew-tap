@@ -11,13 +11,13 @@ Personal Homebrew formulae for [undivisible](https://github.com/undivisible).
 | `folk-around` | MCP agent for computer control ([undivisible/folk-around](https://github.com/undivisible/folk-around)) |
 | `poke-around` | Expose your machine to your Poke AI assistant via an MCP tunnel ([undivisible/poke-around](https://github.com/undivisible/poke-around)) |
 | `drift-wallpaper` | Fluid live wallpaper for macOS, Windows, and Linux ([undivisible/drift-wallpaper](https://github.com/undivisible/drift-wallpaper)) |
-| `apollo` | Lightweight AI agent runtime / openclaw for builders ([tschk/apollo](https://github.com/tschk/apollo); formerly `unthinkclaw`) |
+| `apollo` | Lightweight AI agent runtime / openclaw for builders ([softwarecorporation/apollo](https://github.com/softwarecorporation/apollo); formerly `unthinkclaw`) |
 | `rs-peekaboo` | Rust-native cross-platform computer-use CLI and library ([undivisible/rs_peekaboo](https://github.com/undivisible/rs_peekaboo)) |
 | `herdr-gui` | macOS GUI for Herdr (Apple Silicon) ([undivisible/herdr-gui](https://github.com/undivisible/herdr-gui)) |
-| `rx4` | Agent harness engine — loop, tools, providers, sessions, permissions, computer-use ([tschk/rotary](https://github.com/tschk/rotary)) |
-| `tk` | AI coding agent TUI — rx4 harness + crepuscularity-tui ([tschk/telekinesis](https://github.com/tschk/telekinesis)) |
+| `rx4` | Agent harness engine — loop, tools, providers, sessions, permissions, computer-use ([softwarecorporation/rotary](https://github.com/softwarecorporation/rotary)) |
+| `tk` | AI coding agent TUI — rx4 harness + crepuscularity-tui ([softwarecorporation/telekinesis](https://github.com/softwarecorporation/telekinesis)) |
 | `oil` | Native Linux package manager with system-PM interop ([semitechnological/oil](https://github.com/semitechnological/oil)) |
-| `inauguration` | Multi-language compiler with JIT, Core IR, and 40 frontends ([tschk/inauguration](https://github.com/tschk/inauguration)) |
+| `inauguration` | Multi-language compiler with JIT, Core IR, and 40 frontends ([softwarecorporation/inauguration](https://github.com/softwarecorporation/inauguration)) |
 
 `poke-around` is a community project — not affiliated with Poke or The Interaction Company.
 
@@ -98,7 +98,7 @@ Prebuilt binaries are only published for the platforms listed below; source-buil
 ### Verification
 
 - **vro** installs prebuilt GitHub Release binaries. Release assets include `*.sha256` for manual checks (`shasum -a 256 -c …`). Refresh formula checksums with `bash /path/to/vro/scripts/print-release-shas.sh v1.2.3` (example).
-- **apollo** replaces the old `unthinkclaw` formula. The GitHub repo `undivisible/unthinkclaw` redirects to `tschk/apollo`; install with `wax install apollo` / `brew install apollo`.
+- **apollo** replaces the old `unthinkclaw` formula. The GitHub repo `undivisible/unthinkclaw` redirects to `softwarecorporation/apollo`; install with `wax install apollo` / `brew install apollo`.
 - **herdr-gui** is macOS Apple Silicon only (upstream ships no Intel bottle).
 - **oil** builds from source and needs a Rust toolchain.
 - **inauguration** currently ships macOS ARM and Linux x86_64 bottles (no macOS Intel asset upstream).
