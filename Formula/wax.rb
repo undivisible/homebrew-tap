@@ -1,8 +1,8 @@
 class Wax < Formula
   desc "Fast Homebrew-compatible package manager"
   homepage "https://github.com/plyght/wax"
-  url "https://github.com/plyght/wax/archive/refs/tags/v0.20.27.tar.gz"
-  sha256 "16c3e932adb131707e15a4a44799dd4d3cdacc8840cb6620f617d8c6d563b348"
+  url "https://github.com/plyght/wax/archive/refs/tags/v0.20.35.tar.gz"
+  sha256 "0f31adcf5700f3a040f7e35f464fd54b70023a41d12df922ced6b76d20f71120"
   head "https://github.com/plyght/wax.git", branch: "master"
   license "MIT"
 

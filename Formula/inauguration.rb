@@ -1,20 +1,20 @@
 class Inauguration < Formula
   desc "Multi-language compiler with JIT, Core IR, and 40 frontends"
   homepage "https://github.com/softwarecorporation/inauguration"
-  version "0.9.6"
+  version "0.9.322"
   head "https://github.com/softwarecorporation/inauguration.git", branch: "master"
 
   on_macos do
     on_arm do
-      url "https://github.com/softwarecorporation/inauguration/releases/download/v0.9.6/in-macos-aarch64.tar.gz"
-      sha256 "a08ecf4825902d9afcccd7aa3a66992146fd96d1ab3e3f31efc911061181779d"
+      url "https://github.com/softwarecorporation/inauguration/releases/download/v0.9.322/in-macos-aarch64.tar.gz"
+      sha256 "3e38d4c2efd93fc9b6a9fa53b0c4d2ba00f5b42b9e68963eb463b8f153f2c8d3"
     end
   end
 
   on_linux do
     on_x86_64 do
-      url "https://github.com/softwarecorporation/inauguration/releases/download/v0.9.6/in-linux-x86_64.tar.gz"
-      sha256 "93eb2e451e58e63723d14e18ef56d8717855b1cef9eee0fc15d6e6c3de76ed02"
+      url "https://github.com/softwarecorporation/inauguration/releases/download/v0.9.322/in-linux-x86_64.tar.gz"
+      sha256 "66ffb4b8a907bb8a0b21c7968600c941355e05aad2c83c990317327cba07d459"
     end
   end
 

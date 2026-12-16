@@ -14,7 +14,6 @@ Personal Homebrew formulae for [undivisible](https://github.com/undivisible).
 | `apollo` | Lightweight AI agent runtime / openclaw for builders ([softwarecorporation/apollo](https://github.com/softwarecorporation/apollo); formerly `unthinkclaw`) |
 | `rs-peekaboo` | Rust-native cross-platform computer-use CLI and library ([undivisible/rs_peekaboo](https://github.com/undivisible/rs_peekaboo)) |
 | `herdr-gui` | macOS GUI for Herdr (Apple Silicon) ([undivisible/herdr-gui](https://github.com/undivisible/herdr-gui)) |
-| `rx4` | Agent harness engine — loop, tools, providers, sessions, permissions, computer-use ([softwarecorporation/rotary](https://github.com/softwarecorporation/rotary)) |
 | `tk` | AI coding agent TUI — rx4 harness + crepuscularity-tui ([softwarecorporation/telekinesis](https://github.com/softwarecorporation/telekinesis)) |
 | `oil` | Native Linux package manager with system-PM interop ([semitechnological/oil](https://github.com/semitechnological/oil)) |
 | `inauguration` | Multi-language compiler with JIT, Core IR, and 40 frontends ([softwarecorporation/inauguration](https://github.com/softwarecorporation/inauguration)) |
@@ -90,7 +89,6 @@ Prebuilt binaries are only published for the platforms listed below; source-buil
 | `apollo` | macOS Intel + ARM, Linux x86_64 | replaces `unthinkclaw` |
 | `rs-peekaboo` | — | builds from source, needs Rust |
 | `herdr-gui` | macOS ARM | Apple Silicon only |
-| `rx4` | — | builds from source, needs Rust |
 | `tk` | macOS Intel + ARM, Linux x86_64 + ARM | |
 | `oil` | — | Linux-native, builds from source, needs Rust |
 | `inauguration` | macOS ARM, Linux x86_64 | |

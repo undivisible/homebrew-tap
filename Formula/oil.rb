@@ -1,8 +1,8 @@
 class Oil < Formula
   desc "Native Linux package manager with system-PM interop"
   homepage "https://github.com/semitechnological/oil"
-  url "https://github.com/semitechnological/oil/archive/refs/tags/v0.3.16.tar.gz"
-  sha256 "9b3d7e914dae28d96455a85505dfb73bc0e1e755ceb2549b872f5359867575d4"
+  url "https://github.com/semitechnological/oil/archive/refs/tags/v0.3.17.tar.gz"
+  sha256 "744f9eba79da5621294bce3067889a12446572bc1db5482730960444849055e0"
   head "https://github.com/semitechnological/oil.git", branch: "master"
   license "MPL-2.0"
 

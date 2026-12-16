@@ -2,6 +2,7 @@ class Rover < Formula
   desc "Fast launcher with Tinycast UI, SF Symbols, and Warp terminal"
   homepage "https://github.com/semitechnological/rover"
   license "MIT"
+  version "0.0.1"
   head "https://github.com/semitechnological/rover.git", branch: "main"
 
   on_macos do

@@ -16,6 +16,9 @@ extract_version() {
   if [[ -z "$version" ]]; then
     version=$(sed -n 's|.*/tags/v\([0-9][0-9.]*\)\.tar.gz.*|\1|p' "$file" | head -n 1)
   fi
+  if [[ -z "$version" ]]; then
+    version=$(sed -n 's|.*/download/v\([0-9][0-9.]*\)/.*|\1|p' "$file" | head -n 1)
+  fi
   printf '%s' "$version"
 }
 
