@@ -2,28 +2,28 @@ class Tk < Formula
   desc "AI coding agent TUI — rx4 harness + crepuscularity-tui"
   homepage "https://github.com/softwarecorporation/telekinesis"
   license "MPL-2.0"
-  version "0.6.28"
+  version "0.6.29"
   head "https://github.com/softwarecorporation/telekinesis.git", branch: "main"
 
   on_macos do
     on_arm do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.28/tk-aarch64-apple-darwin.tar.gz"
-      sha256 "64de82cff6c31cbc36b1d230e21745d58a716fd36331a018b86ef1850575c9f4"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-aarch64-apple-darwin.tar.gz"
+      sha256 "e147935acccc5477f708ec5c43b45b47d616f28b83fd92d1e06414250f1d6c4c"
     end
     on_intel do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.28/tk-x86_64-apple-darwin.tar.gz"
-      sha256 "bd5406b5701ef916f40687489448402d1a977ff8ececc05b144c1b13f44ff71b"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-x86_64-apple-darwin.tar.gz"
+      sha256 "996a4242f5d8315b6f2ea1e650d770b5b60b30b90dd2ff072631a77b7fa0c122"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.28/tk-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6c2ef577ea0822fdcd777f800c4d64ef62ec2acd151501c8e49eb9dde62ffcc5"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "36ecc46636e823084cee9b9d1da59409272d62592a987c51cc445fd040515a13"
     end
     on_intel do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.28/tk-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "300678ab65c32b607f9a5f209284b44f655beaa5033c2efb6e85d21f31b62f64"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e6feb9e3cda704715fdc170a2e9632b7652e4016eb7873f7662ce044df86abee"
     end
   end
 
