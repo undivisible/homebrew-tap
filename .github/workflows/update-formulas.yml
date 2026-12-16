@@ -1,0 +1,34 @@
+name: Update formulae
+
+on:
+  schedule:
+    - cron: "23 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Update formulae to latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ruby scripts/update-formulas.rb
+      - name: Validate formula syntax
+        run: for formula in Formula/*.rb; do ruby -c "$formula"; done
+      - name: Open update pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ github.token }}
+          branch: automation/formula-updates
+          delete-branch: true
+          commit-message: "chore: update formulae to latest releases"
+          title: "chore: update formulae to latest releases"
+          body: "Daily release check with refreshed URLs and checksums."

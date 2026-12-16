@@ -101,7 +101,7 @@ Prebuilt binaries are only published for the platforms listed below; source-buil
 - **oil** builds from source and needs a Rust toolchain.
 - **inauguration** currently ships macOS ARM and Linux x86_64 bottles (no macOS Intel asset upstream).
 - **Missing macOS Intel bottles:** upstream releases currently omit macOS x86_64 for `vro`, `folk-around`, `inauguration`, and `herdr-gui`. Formulae only list platforms that have live release assets — do not invent Intel URLs/checksums.
-- **Version lag:** some formulae can trail GitHub “latest” (or temporarily look ahead if a tag is unpublished). Run `bash scripts/audit-formulas.sh` (add `--strict` in CI to fail on stale). Prefer verified one-off bumps over mass-bumping every formula.
+- **Version updates:** a daily GitHub Actions workflow checks releases, recalculates archive checksums, and opens a pull request when formulae need updating. Run `bash scripts/audit-formulas.sh` locally for a report.
 
 ### Auditing the tap
 
