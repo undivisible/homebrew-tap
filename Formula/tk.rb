@@ -2,28 +2,28 @@ class Tk < Formula
   desc "AI coding agent TUI — rx4 harness + crepuscularity-tui"
   homepage "https://github.com/softwarecorporation/telekinesis"
   license "MPL-2.0"
-  version "0.6.29"
+  version "0.6.30"
   head "https://github.com/softwarecorporation/telekinesis.git", branch: "main"
 
   on_macos do
     on_arm do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-aarch64-apple-darwin.tar.gz"
-      sha256 "e147935acccc5477f708ec5c43b45b47d616f28b83fd92d1e06414250f1d6c4c"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.30/tk-aarch64-apple-darwin.tar.gz"
+      sha256 "b7a48e3f3bd31d9c67c9b03b9151a3c270e406053dccea039560a5d8425082ec"
     end
     on_intel do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-x86_64-apple-darwin.tar.gz"
-      sha256 "996a4242f5d8315b6f2ea1e650d770b5b60b30b90dd2ff072631a77b7fa0c122"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.30/tk-x86_64-apple-darwin.tar.gz"
+      sha256 "4c48416f951d653dc212b1a95d8ca6b28f830ad5c0a3a282126d85179d2ec36a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "36ecc46636e823084cee9b9d1da59409272d62592a987c51cc445fd040515a13"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.30/tk-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7f17ccd8b32e745c15d870853d714f0d9df66dbb03665fb21abc63fbe0b25bf2"
     end
     on_intel do
-      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.29/tk-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e6feb9e3cda704715fdc170a2e9632b7652e4016eb7873f7662ce044df86abee"
+      url "https://github.com/softwarecorporation/telekinesis/releases/download/v0.6.30/tk-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "905cbcedbbd67f8cac5ceb1aa130a489a1cfe2971d2192ced5d55e86919a7254"
     end
   end
 
